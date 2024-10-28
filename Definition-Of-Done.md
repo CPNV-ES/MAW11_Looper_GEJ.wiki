@@ -6,9 +6,9 @@
 
 ## Code quality
 * Code adheres to the PSR12 naming conventions.
-* The code is written in an object oriented manner
+* The code is written in an object oriented manner.
 * The established project directory structure is followed consistently.
-* All business logic is separated from the user interface
+* All business logic is separated from the user interface.
 * Code includes appropriate error handling to ensure robustness.
 * The code is modular and promotes reusability, with minimal ammount of logic duplication.
 
@@ -26,7 +26,7 @@
 
 ## Security
 * The back-end does not permit operations that the front-end is not designed for (e.g., editing an exercise outside of its designated phase).
-* The application is tested for SQL injections
+* The application is tested for SQL injections.
 * Sensitive configurations, such as API keys or credentials, are stored securely as environment variables, not hardcoded in the project or exposed in repositories like GitHub.
 
 ## Deployment
