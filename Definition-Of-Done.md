@@ -1,16 +1,16 @@
 # Definition of Done - Looper
 
 ## Project constraints
-* Project respects the technical constraint : No JavaScript, only PHP, HTML and CSS.
+* The project respects the technical constraint : No JavaScript, only PHP, HTML and CSS.
 * The use of basic libraries is authorized, but frameworks are prohibited.
 
 ## Code quality
-* Code adheres to the PSR12 naming conventions.
-* The code is written in an object oriented manner.
+* The code adheres to PSR12 naming conventions.
+* The code is written in an object-oriented manner.
 * The established project directory structure is followed consistently.
 * All business logic is separated from the user interface.
-* Code includes appropriate error handling to ensure robustness.
-* The code is modular and promotes reusability, with minimal ammount of logic duplication.
+* The code includes appropriate error handling to ensure robustness.
+* The code is modular and promotes reusability, with minimal amount of logic duplication.
 
 ## Testing
 * All tests related to a story must pass successfully.
@@ -30,7 +30,7 @@
 * Sensitive configurations, such as API keys or credentials, are stored securely as environment variables, not hardcoded in the project or exposed in repositories like GitHub.
 
 ## Deployment
-* Deployment is tested on the production Docker stack prior to any release to ensure a smooth release process.
+* Deployment is tested on the production Docker stack prior to any release to ensure a smooth and reliable release process.
 
 ## Approval
 * All merged code on the development branch is reviewed by at least one team member.
