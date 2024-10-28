@@ -37,3 +37,6 @@
 * Reviewer assignments are rotated to ensure diverse perspectives and reduce potential oversights.
 * All libraries used in the project must receive client approval before implementation.
 
+## Database
+* PostgreSQL best practices must be respected, including proper indexing, normalization, and efficient query structuring.
+* Primary keys (PK) should be defined as serial to ensure unique identification of records.
